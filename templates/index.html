@@ -1,0 +1,7 @@
+<h1><b>Welcome to the Word Counter</b></h1>
+<form method="POST" action="counter">
+    {% csrf_token %}
+    <textarea name="text" rows="25" cols="100">
+    </textarea><br>
+    <input type="submit"/>
+</form>
